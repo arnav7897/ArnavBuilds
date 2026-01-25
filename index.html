@@ -961,7 +961,16 @@
             const isMobile = window.innerWidth <= 768;
 
             // Skip animation on mobile
-            if (isMobile) return;
+            if (window.innerWidth < 769) {
+        journeyTimeline.style.transform = 'none';
+        journeyTimelineBack.style.transform = 'none';
+        journeyTimeline.style.overflow = 'visible';
+        journeyTimeline.style.height = 'auto';
+        journeyTimeline.style.zIndex = 'auto';
+        journeyTimelineBack.style.display = 'none';
+        return;
+}
+
 
             const scrollY = window.scrollY;
             const initialGapHeight = 300;

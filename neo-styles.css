@@ -195,6 +195,16 @@ html {
     bottom: 15%;
     left: 8%;
   }
+
+    .journey-map-container {
+    position: relative;
+    height: 300px; /* NOT 100vh */
+  }
+
+  #journey-map {
+    height: 100%;
+  }
+
 }
 
 :root {
