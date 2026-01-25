@@ -912,6 +912,7 @@ body[data-theme="dark"] .job-desc i {
   grid-row: 2 / 3;
   margin-left: -20px;
   align-self: center;
+  
 }
 
 .btn-coffee {
@@ -1067,9 +1068,10 @@ body[data-theme="dark"] .job-desc i {
   border: var(--border-width) solid var(--border);
   box-shadow: 8px 8px 0 var(--border);
   background: var(--accent);
+object-position: 30% 20%;
   position: relative;
   z-index: 2;
-  transform-origin: right top;
+  transform-origin: left top;
   transform: rotate(0deg);
   transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 }
@@ -1186,6 +1188,7 @@ body[data-theme="dark"] .job-desc i {
   flex-wrap: wrap;
   gap: 1rem;
   justify-content: center;
+  margin-bottom: 10px;
 }
 
 .tech-badge {
@@ -3434,9 +3437,9 @@ body[data-theme="dark"] .language-item:hover {
 }
 
 .creator-tagline {
-  font-size: 1.1rem;
+  /* font-size: 1.1rem; */
   color: var(--text);
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
   opacity: 0.8;
 }
 
@@ -3452,6 +3455,8 @@ body[data-theme="dark"] .language-item:hover {
   font-size: 0.95rem;
   text-decoration: none;
   color: var(--text);
+    margin-bottom: 2rem;
+    margin-top:1rem;
   transition: all 0.2s ease;
 }
 
