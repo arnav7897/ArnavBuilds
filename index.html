@@ -959,17 +959,18 @@
             if (!pageGap || !paperTearBottom) return;
 
             const isMobile = window.innerWidth <= 768;
-
-            // Skip animation on mobile
-            if (window.innerWidth < 769) {
-        journeyTimeline.style.transform = 'none';
-        journeyTimelineBack.style.transform = 'none';
-        journeyTimeline.style.overflow = 'visible';
-        journeyTimeline.style.height = 'auto';
-        journeyTimeline.style.zIndex = 'auto';
-        journeyTimelineBack.style.display = 'none';
-        return;
+if (window.innerWidth < 769) {
+    pageGap.style.setProperty('height', '0px', 'important');
+    paperTearBottom.style.setProperty('margin-top', '0px', 'important');
+    if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '1';
+    if (tearTapeSticker) {
+        tearTapeSticker.style.opacity = '1';
+        tearTapeSticker.style.transform = 'none';
+    }
+    return;
 }
+
+
 
 
             const scrollY = window.scrollY;
@@ -1176,7 +1177,19 @@
             if (!journeyTimeline || !journeyTimelineBack) return;
 
             // Only run animation on desktop
-            if (window.innerWidth < 769) return;
+if (window.innerWidth < 769) {
+    journeyTimeline.style.transform = 'none';
+    journeyTimeline.style.overflow = 'visible';
+    journeyTimeline.style.height = 'auto';
+    journeyTimeline.style.position = 'relative';
+    journeyTimeline.style.zIndex = 'auto';
+
+    journeyTimelineBack.style.display = 'none';
+    journeyTimelineBack.style.transform = 'none';
+
+    return;
+}
+
 
             const scrollY = window.scrollY;
             const windowHeight = window.innerHeight;
