@@ -3531,3 +3531,102 @@ body[data-theme="dark"] .nav-lazyfire {
     padding-bottom: 0.5rem;
   }
 }
+
+/* Additive layout helpers for dual project links, education coursework, achievements & tablet nav */
+.creator-links {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.creator-links .creator-github {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.education-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.coursework-label {
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+
+#achievements .stat-number {
+  font-size: 2.25rem;
+  color: var(--text);
+}
+
+#achievements .stat-card:hover .stat-number,
+#achievements .stat-card:hover .stat-label {
+  color: #000000;
+}
+
+.stat-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+body[data-theme="dark"] #achievements .stat-number {
+  color: var(--secondary);
+}
+
+body[data-theme="dark"] #achievements .stat-card:hover .stat-number,
+body[data-theme="dark"] #achievements .stat-card:hover .stat-label {
+  color: #000000;
+}
+
+body[data-theme="dark"] .highlight-box .skill-box-title {
+  color: #000000;
+}
+
+body[data-theme="dark"] .neo-marker-label,
+body[data-theme="dark"] .map-popup-country {
+  color: #000000;
+}
+
+#journey-map.map-zoom-low .neo-marker:not(.neo-marker-current) .neo-marker-label {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+#journey-map.map-zoom-low .neo-marker:hover .neo-marker-label {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .nav-right {
+    gap: 0.75rem;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  .nav-cta {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .education-badges {
+    justify-content: flex-start;
+  }
+}
